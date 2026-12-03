@@ -1,6 +1,6 @@
 cask "twentytwenty" do
-  version "1.0.1"
-  sha256 "73acc51703574488d2ccab988637c956ad18cf6be1dac83afa9b7988fe17f0f0"
+  version "1.1.0"
+  sha256 "827315bec9c81ce30577d1dda50bc8738de07815420636b29dc4ca572350fa95"
 
   url "https://github.com/MuhammadWaleed-Animations/twenty-twenty/releases/download/v#{version}/TwentyTwenty.zip"
   name "TwentyTwenty"
