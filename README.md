@@ -1,9 +1,9 @@
-# Homebrew Tap
+# Homebrew Apps
 
 Homebrew casks for apps by MuhammadWaleed-Animations.
 
 ```sh
-brew install --cask muhammadwaleed-animations/tap/twentytwenty
+brew install --cask muhammadwaleed-animations/apps/twentytwenty
 ```
 
 | Cask | Description |
