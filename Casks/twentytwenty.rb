@@ -12,13 +12,13 @@ cask "twentytwenty" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "TwentyTwenty.app"
 
   # App is not notarized, so clear the download quarantine flag
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/TwentyTwenty.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/TwentyTwenty.app"], must_succeed: false
   end
 
   uninstall quit: "local.twentytwenty.app"
